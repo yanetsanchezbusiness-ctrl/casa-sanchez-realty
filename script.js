@@ -128,15 +128,42 @@ const io = new IntersectionObserver(entries => entries.forEach(e => {
 }), { threshold: 0.12 });
 document.querySelectorAll(".reveal").forEach(el => io.observe(el));
 
-// Contact form: GitHub Pages has no server, so this opens the visitor's email app.
-// To receive submissions directly, connect a form service (e.g. Formspree); see README.
+// Contact form: sends submissions to the broker's inbox through Web3Forms (web3forms.com).
+// The access key is public by design; manage the form and its email address at app.web3forms.com.
+const WEB3FORMS_KEY = "c5ae8c48-5054-40f1-89a2-4d3f10005e6a";
 const form = document.getElementById("contact-form");
-if (form) form.addEventListener("submit", e => {
+if (form) form.addEventListener("submit", async e => {
   e.preventDefault();
   const f = e.target;
-  const body = `Name: ${f.first.value} ${f.last.value}\nEmail: ${f.email.value}\nPhone: ${f.phone.value}\nArea: ${f.area.value}\nInterested in: ${f.topic.value}\n\n${f.message.value}`;
-  location.href = `mailto:yanet@casasanchezrealty.com?subject=${encodeURIComponent("Website inquiry: " + f.topic.value)}&body=${encodeURIComponent(body)}`;
-  document.getElementById("form-note").textContent = "Thank you! Your email app should open to send your message.";
+  const note = document.getElementById("form-note");
+  const button = f.querySelector('button[type="submit"]');
+  const name = `${f.first.value} ${f.last.value}`.trim();
+  const data = {
+    access_key: WEB3FORMS_KEY,
+    subject: `Website inquiry: ${f.topic.value} (${name})`,
+    from_name: "Casa Sanchez Realty website",
+    replyto: f.email.value,
+    name, email: f.email.value, phone: f.phone.value,
+    area: f.area.value, interested_in: f.topic.value, message: f.message.value,
+    botcheck: f.botcheck ? f.botcheck.checked : false,
+  };
+  button.disabled = true;
+  note.textContent = "Sending...";
+  try {
+    const res = await fetch("https://api.web3forms.com/submit", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Accept: "application/json" },
+      body: JSON.stringify(data),
+    });
+    const out = await res.json();
+    if (!out.success) throw new Error(out.message);
+    f.reset();
+    note.textContent = "Thank you! Your message was sent. An agent will reply within one business day.";
+  } catch (err) {
+    note.innerHTML = 'Sorry, your message could not be sent. Please call <a href="tel:+13219001799">(321) 900-1799</a> or email <a href="mailto:yanet@casasanchezrealty.com">yanet@casasanchezrealty.com</a>.';
+  } finally {
+    button.disabled = false;
+  }
 });
 
 const year = document.getElementById("year");

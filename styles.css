@@ -235,3 +235,4 @@ p + p { margin-top: 1.1rem; }
 .sold-card .specs { font-size: .82rem; color: var(--muted); }
 .sold-card .sold-side { font-size: .78rem; margin-top: .9rem; padding-top: .9rem; border-top: 1px solid var(--line); color: var(--muted); }
 @media (max-width: 620px) { .sold-stats { gap: 2rem; margin-top: 1.4rem; } }
+.hp { display: none; }

@@ -39,4 +39,4 @@ After launch: create a **Google Business Profile** for the office, submit `sitem
 3. Custom domain: enter `casasanchezrealty.com` under **Settings → Pages → Custom domain**, then point the domain's DNS (at GoDaddy) to GitHub Pages. The canonical URLs and sitemap assume this domain; if you use a different address, run `tools\build-areas.ps1 -Site https://your-address` and update the URLs in `index.html` and `robots.txt`.
 
 ## Contact form
-GitHub Pages can't process forms, so the form opens the visitor's email app. To receive messages directly, sign up for a form service such as Formspree and set the form's `action` to the URL they give you.
+The form sends messages through Web3Forms (free, 250 a month) to the email on the Web3Forms account (app.web3forms.com, signed in with yanetsanchezbusiness@gmail.com). The access key is `WEB3FORMS_KEY` in `script.js`.
