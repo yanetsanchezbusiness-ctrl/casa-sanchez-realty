@@ -54,7 +54,8 @@ const altText = l => `${l.name}, ${l.land ? "land" : `${l.beds} bedroom home`} $
 function renderListings(filter = "all") {
   if (!grid) return;
   const area = grid.dataset.area;
-  const items = LISTINGS.filter(l => (!area || l.area === area) && (filter === "all" || l.type === filter));
+  const limit = Number(grid.dataset.limit) || Infinity;
+  const items = LISTINGS.filter(l => (!area || l.area === area) && (filter === "all" || l.type === filter)).slice(0, limit);
   grid.innerHTML = items.map(l => `
       <article class="listing">
         <a class="listing-link" href="${l.url || "#contact"}"${l.url ? ' target="_blank" rel="noopener"' : ""}>
@@ -124,6 +125,9 @@ if (menuBtn && nav) {
 const topic = document.getElementById("topic");
 document.querySelectorAll("[data-topic]").forEach(el =>
   el.addEventListener("click", () => { if (topic) topic.value = el.dataset.topic; }));
+// Links like contact.html?topic=Selling%20a%20home preselect the topic too
+const topicParam = new URLSearchParams(location.search).get("topic");
+if (topic && topicParam && [...topic.options].some(o => o.value === topicParam)) topic.value = topicParam;
 
 // Fade-in on scroll
 const io = new IntersectionObserver(entries => entries.forEach(e => {

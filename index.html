@@ -53,18 +53,16 @@
 </head>
 <body>
 
-  <!-- Header -->
   <header class="site-header" id="top">
-    <a href="#top" class="logo" aria-label="Casa Sanchez Realty home"><img class="logo-on-dark" src="images/logo-horizontal-white.png" alt="Casa Sanchez Realty" width="262" height="60"><img class="logo-on-light" src="images/logo-horizontal-dark.png" alt="" width="262" height="60"></a>
+    <a href="index.html" class="logo" aria-label="Casa Sanchez Realty home"><img class="logo-on-dark" src="images/logo-horizontal-white.png" alt="Casa Sanchez Realty" width="262" height="60"><img class="logo-on-light" src="images/logo-horizontal-dark.png" alt="" width="262" height="60"></a>
     <nav class="nav" aria-label="Main">
-      <a href="#about">About</a>
-      <a href="#areas">Areas</a>
+      <a href="about.html">About</a>
+      <a href="areas.html">Areas</a>
       <a href="search.html">Search Homes</a>
-      <a href="#listings">Properties</a>
-      <a href="#services">Services</a>
-      <a href="#team">Our Team</a>
-      <a href="#join">Careers</a>
-      <a href="#contact">Contact</a>
+      <a href="properties.html">Properties</a>
+      <a href="services.html">Services</a>
+      <a href="about.html#join">Careers</a>
+      <a href="contact.html">Contact</a>
     </nav>
     <button class="menu-btn" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
   </header>
@@ -76,7 +74,7 @@
       <h1>Casa Sanchez <span class="sr-only">Realty, Orlando &amp; Kissimmee Real Estate</span></h1>
       <p class="kicker">Where Trust Turns into Legacy</p>
       <p class="kicker">Orlando · Kissimmee · Central Florida · Se habla español</p>
-      <a href="#listings" class="btn btn-light">Explore Properties</a>
+      <a href="properties.html" class="btn btn-light">Explore Properties</a>
     </div>
   </section>
 
@@ -101,208 +99,65 @@
         <a class="area-card featured reveal" href="areas/kissimmee.html"><img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1200&q=75&auto=format" alt="Home with pool in Kissimmee, Florida" loading="lazy"><div><span>Osceola County · Featured Area</span><h3>Kissimmee</h3></div></a>
         <a class="area-card reveal" href="areas/orlando.html"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=700&q=75&auto=format" alt="Modern home in Orlando, Florida" loading="lazy"><div><span>Orange County</span><h3>Orlando</h3></div></a>
         <a class="area-card reveal" href="areas/st-cloud.html"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=700&q=75&auto=format" alt="Living room in a St. Cloud, Florida home" loading="lazy"><div><span>Osceola County</span><h3>St. Cloud</h3></div></a>
-        <a class="area-card reveal" href="areas/lake-nona.html"><img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=700&q=75&auto=format" alt="New home in Lake Nona, Orlando" loading="lazy"><div><span>Orange County</span><h3>Lake Nona</h3></div></a>
-        <a class="area-card reveal" href="areas/winter-park.html"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=700&q=75&auto=format" alt="Interior of a Winter Park, Florida home" loading="lazy"><div><span>Orange County</span><h3>Winter Park</h3></div></a>
-        <a class="area-card reveal" href="areas/winter-garden.html"><img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=700&q=75&auto=format" alt="Family home in Winter Garden, Florida" loading="lazy"><div><span>Orange County</span><h3>Winter Garden</h3></div></a>
-        <a class="area-card reveal" href="areas/clermont.html"><img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=700&q=75&auto=format" alt="Home in Clermont, Florida" loading="lazy"><div><span>Lake County</span><h3>Clermont</h3></div></a>
-        <a class="area-card reveal" href="areas/sanford.html"><img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=700&q=75&auto=format" alt="Home in Sanford, Florida" loading="lazy"><div><span>Seminole County</span><h3>Sanford</h3></div></a>
-        <a class="area-card reveal" href="areas/oviedo.html"><img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=700&q=75&auto=format" alt="Home in Oviedo, Florida" loading="lazy"><div><span>Seminole County</span><h3>Oviedo</h3></div></a>
       </div>
+      <p class="center more-link reveal"><a href="areas.html" class="link-arrow">See all 9 areas →</a></p>
     </div>
   </section>
 
-  <!-- Listings -->
+  <!-- Featured listings (first 3; all of them are on properties.html) -->
   <section class="section tint" id="listings">
     <div class="container">
       <div class="head-row reveal">
         <h2 class="display"><em>Featured</em> Homes</h2>
-        <div class="filters" role="group" aria-label="Filter properties">
-          <button class="filter active" data-filter="all">All</button>
-          <button class="filter" data-filter="sale">For Sale</button>
-          <button class="filter" data-filter="rent">For Lease</button>
-        </div>
-      </div>
-      <div class="listing-grid" id="listing-grid"></div>
-      <p class="fine">Current listings by Casa Sanchez Realty on Stellar MLS. <a href="search.html">Search all homes →</a></p>
-    </div>
-  </section>
-
-  <!-- Recently sold (edit the SOLD list in script.js) -->
-  <section class="section" id="sold">
-    <div class="container">
-      <div class="head-row reveal">
-        <h2 class="display"><em>Recently</em> Sold</h2>
         <div class="sold-stats">
           <div><strong id="sold-volume">$2.4M+</strong><span>Sold in 2026</span></div>
           <div><strong id="sold-count">6</strong><span>Homes closed</span></div>
         </div>
       </div>
-      <div class="sold-grid reveal" id="sold-grid"></div>
-      <p class="fine">Closed sales by Casa Sanchez Realty agents, January to December 2026, per Stellar MLS. Thinking of selling? <a href="#contact" data-topic="Selling a home">Get a free home valuation →</a></p>
+      <div class="listing-grid" id="listing-grid" data-limit="3"></div>
+      <p class="center more-link reveal"><a href="properties.html" class="link-arrow">View all properties &amp; recent sales →</a></p>
     </div>
   </section>
 
-  <!-- Services -->
-  <section class="section tint" id="services">
+  <!-- Services (short; full text on services.html) -->
+  <section class="section" id="services">
     <div class="container">
       <p class="kicker center reveal">Services</p>
       <h2 class="display center reveal">Who You Work With <em>Matters</em></h2>
       <div class="services">
-        <article class="service reveal">
+        <a class="service reveal" href="services.html">
           <img class="service-img" src="images/service-buying.jpg" alt="Modern farmhouse home for sale in Central Florida" width="900" height="507" loading="lazy">
           <span class="num">01.</span>
           <h3>Buying</h3>
-          <p>An experienced agent brings in-depth market knowledge, strategic negotiation skills and a commitment to protecting your interests at every stage of the transaction, from identifying the right opportunities and crafting a competitive offer to navigating negotiations and managing critical deadlines.</p>
-        </article>
-        <article class="service reveal">
+          <p>Market knowledge and strong negotiation to protect you from first showing to closing.</p>
+        </a>
+        <a class="service reveal" href="services.html">
           <img class="service-img" src="images/service-selling.jpg" alt="Open-concept kitchen and living room of a home being sold" width="900" height="459" loading="lazy">
           <span class="num">02.</span>
           <h3>Selling</h3>
-          <p>Selling your home is a major investment. We combine market expertise with boutique service to make sure your property achieves its full value, from professional photography and targeted exposure to preparing your home for market, negotiating offers and managing every step to closing.</p>
-        </article>
-        <article class="service reveal">
+          <p>Boutique marketing and pricing strategy so your home achieves its full value.</p>
+        </a>
+        <a class="service reveal" href="services.html">
           <img class="service-img" src="images/service-new-construction.jpg" alt="Sketch of a new construction modern Florida home" width="900" height="507" loading="lazy">
           <span class="num">03.</span>
           <h3>New Construction</h3>
-          <p>If you are considering a newly built home, it is important to have expert guidance and be well informed about the process and everything it involves, from selecting the builder to the final walkthrough and closing.</p>
-        </article>
+          <p>Expert guidance from choosing the builder to the final walkthrough.</p>
+        </a>
       </div>
+      <p class="center more-link reveal"><a href="services.html" class="link-arrow">How we work →</a></p>
     </div>
   </section>
 
-  <!-- Broker -->
-  <section class="section split" id="team">
-    <div class="split-photo reveal"><img src="images/yanet-sanchez-broker.jpg" alt="Yanet Sanchez, broker and founder of Casa Sanchez Realty in Orlando, Florida" width="900" height="1349" loading="lazy"></div>
-    <div class="split-text reveal">
-      <p class="kicker">Meet the Broker</p>
-      <h2 class="display">Yanet <em>Sanchez</em></h2>
-      <p class="kicker" style="margin-bottom:1.6rem">Broker &amp; Founder</p>
-      <p>As broker and founder of Casa Sanchez Realty, with experience in the Florida real estate market, I have built my business on a foundation of integrity, professionalism and a genuine commitment to helping clients achieve their real estate goals. Buying, selling or investing in real estate is more than just a transaction. It is a significant life decision that deserves personalized guidance and expert representation.</p>
-      <p>My approach is centered on exceptional service, clear communication and strategic market insight at every stage of the process. By combining strong negotiation skills with local market knowledge, I help clients navigate today's competitive real estate landscape with confidence.</p>
-      <p>Whether working with first-time homebuyers, luxury homeowners, investors or families relocating to Florida, my priority is to build lasting relationships based on trust, transparency and results, providing a seamless experience while protecting my clients' best interests every step of the way.</p>
-      <a href="#contact" class="link-arrow">Schedule a consultation →</a>
-    </div>
-  </section>
-
-  <!-- Agents -->
-  <section class="section tint agents" id="agents">
-    <div class="container agents-wrap">
-      <div class="agents-photo reveal"><img src="images/lopez-group.jpg" alt="Nicole Lopez and Manny Lopez of The Lopez Group, Casa Sanchez Realty agents" width="1100" height="852" loading="lazy"></div>
-      <div class="agents-text">
-        <p class="kicker reveal">Our Team</p>
-        <h2 class="display reveal">Meet Our <em>Agents</em></h2>
-        <div class="agent-list">
-          <div class="agent reveal">
-            <h3>The Lopez Group</h3>
-            <p>Nicole Lopez &amp; Manny Lopez</p>
-          </div>
-          <div class="agent reveal">
-            <h3>Victor Enrique Berrocal</h3>
-            <p>Realtor</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Philosophy -->
-  <section class="section philosophy">
+  <!-- Call to action -->
+  <section class="section join" id="contact" style="background-image:linear-gradient(rgba(30,27,23,.68),rgba(30,27,23,.68)),url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1800&q=80')">
     <div class="narrow center reveal">
-      <p class="kicker light">Our Philosophy</p>
-      <h2 class="display light">Real estate is personal.<br><em>We treat it that way.</em></h2>
-      <p>Every client is different. We take the time to understand your goals, explain your options plainly and advocate for you as we would for our own family, with integrity, discretion and care.</p>
-    </div>
-  </section>
-
-  <!-- Process -->
-  <section class="section" id="process">
-    <div class="container process">
-      <div class="process-intro reveal">
-        <p class="kicker">Our Process</p>
-        <h2 class="display">Your Journey <em>Home</em></h2>
-        <div class="process-img" style="background-image:url('https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1000&q=80')"></div>
-      </div>
-      <div class="steps">
-        <details class="step reveal" open>
-          <summary><span class="num">01.</span> Consultation</summary>
-          <p>We start by listening. We learn your goals, timeline and budget, and lay out a clear plan, whether you are buying, selling or investing.</p>
-        </details>
-        <details class="step reveal">
-          <summary><span class="num">02.</span> Search &amp; Strategy</summary>
-          <p>For buyers, curated showings and honest feedback on every property. For sellers, pricing analysis, staging advice and a tailored marketing launch.</p>
-        </details>
-        <details class="step reveal">
-          <summary><span class="num">03.</span> Negotiation</summary>
-          <p>We advocate firmly on price and terms, review every document with you and keep you informed at each step, in the language you prefer.</p>
-        </details>
-        <details class="step reveal">
-          <summary><span class="num">04.</span> Closing &amp; Beyond</summary>
-          <p>We coordinate inspections, appraisal, lenders and title through to the keys in your hand, and stay your resource long after.</p>
-        </details>
-      </div>
-    </div>
-  </section>
-
-  <!-- Careers -->
-  <section class="section join" id="join" style="background-image:linear-gradient(rgba(30,27,23,.68),rgba(30,27,23,.68)),url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1800&q=80')">
-    <div class="narrow center reveal">
-      <p class="kicker light">Careers</p>
-      <h2 class="display light">Elevate Your Career with <em>Casa Sanchez Realty</em></h2>
-      <p>Ready to take your business to a new level? Join the team. We seek applicants with at least two years of experience as a full-time Realtor, but we welcome all inquiries and ensure complete confidentiality.</p>
-      <a href="#contact" class="btn btn-light" data-topic="Joining the brokerage">Apply Now</a>
-    </div>
-  </section>
-
-  <!-- Contact -->
-  <section class="section tint" id="contact">
-    <div class="container contact">
-      <div class="reveal">
-        <p class="kicker">Contact</p>
-        <h2 class="display">Let's Begin<br><em>Your Next Move</em></h2>
-        <p>Send us a note and an agent will reply within one business day.</p>
-        <dl class="details">
-          <dt>Phone</dt><dd><a href="tel:+13219001799">(321) 900-1799</a></dd>
-          <dt>Email</dt><dd><a href="mailto:yanet@casasanchezrealty.com">yanet@casasanchezrealty.com</a></dd>
-          <dt>Office</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=8803+Futures+Dr+Suite+14B+Orlando+FL+32819" target="_blank" rel="noopener">8803 Futures Dr, Suite 14B<br>Orlando, FL 32819</a></dd>
-          <dt>Hours</dt><dd>Monday to Thursday, 9 AM to 5 PM<br>Friday, 9 AM to 12 PM<br>Saturday &amp; Sunday, closed</dd>
-        </dl>
-      </div>
-      <form class="contact-form reveal" id="contact-form">
-        <div class="row">
-          <label>First name<input type="text" name="first" required></label>
-          <label>Last name<input type="text" name="last"></label>
-        </div>
-        <label>Email<input type="email" name="email" required></label>
-        <label>Phone<input type="tel" name="phone"></label>
-        <label>Area
-          <select name="area">
-            <option>Orlando</option>
-            <option>Kissimmee</option>
-            <option>St. Cloud</option>
-            <option>Lake Nona</option>
-            <option>Winter Park</option>
-            <option>Winter Garden</option>
-            <option>Clermont</option>
-            <option>Sanford</option>
-            <option>Oviedo</option>
-            <option>Other / Not sure</option>
-          </select>
-        </label>
-        <label>I'm interested in
-          <select name="topic" id="topic">
-            <option>Buying a home</option>
-            <option>Selling a home</option>
-            <option>New construction</option>
-            <option>Investing</option>
-            <option>Joining the brokerage</option>
-            <option>Something else</option>
-          </select>
-        </label>
-        <label>Message<textarea name="message" rows="4"></textarea></label>
-        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <button class="btn" type="submit">Send</button>
-        <p class="form-note" id="form-note" role="status"></p>
-      </form>
+      <p class="kicker light">Contact</p>
+      <h2 class="display light">Let's Begin <em>Your Next Move</em></h2>
+      <p>Talk to a bilingual agent today. We reply within one business day.</p>
+      <p class="idx-actions">
+        <a href="contact.html" class="btn btn-light">Send a Message</a>
+        <a href="about.html" class="btn btn-light btn-ghost">Meet the Team</a>
+      </p>
     </div>
   </section>
   </main>
@@ -312,7 +167,7 @@
     <p class="kicker light">Realty &amp; Brokerage · Where Trust Turns into Legacy</p>
     <p class="footer-contact">8803 Futures Dr, Suite 14B, Orlando, FL 32819 · <a href="tel:+13219001799">(321) 900-1799</a> · <a href="mailto:yanet@casasanchezrealty.com">yanet@casasanchezrealty.com</a></p>
     <nav class="footer-nav">
-      <a href="#about">About</a><a href="#areas">Areas</a><a href="search.html">Search Homes</a><a href="#listings">Properties</a><a href="#services">Services</a><a href="#join">Careers</a><a href="#contact">Contact</a>
+      <a href="about.html">About</a><a href="areas.html">Areas</a><a href="search.html">Search Homes</a><a href="properties.html">Properties</a><a href="services.html">Services</a><a href="about.html#join">Careers</a><a href="contact.html">Contact</a>
     </nav>
     <nav class="footer-nav" aria-label="Areas we serve">
       <a href="areas/kissimmee.html">Kissimmee</a><a href="areas/orlando.html">Orlando</a><a href="areas/st-cloud.html">St. Cloud</a><a href="areas/lake-nona.html">Lake Nona</a><a href="areas/winter-park.html">Winter Park</a><a href="areas/winter-garden.html">Winter Garden</a><a href="areas/clermont.html">Clermont</a><a href="areas/sanford.html">Sanford</a><a href="areas/oviedo.html">Oviedo</a>

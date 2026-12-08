@@ -101,12 +101,12 @@ foreach ($a in $areas) {
   <header class="site-header" id="top">
     <a href="../index.html" class="logo" aria-label="Casa Sanchez Realty home"><img class="logo-on-dark" src="../images/logo-horizontal-white.png" alt="Casa Sanchez Realty" width="262" height="60"><img class="logo-on-light" src="../images/logo-horizontal-dark.png" alt="" width="262" height="60"></a>
     <nav class="nav" aria-label="Main">
-      <a href="../index.html#about">About</a>
-      <a href="../index.html#areas">Areas</a>
+      <a href="../about.html">About</a>
+      <a href="../areas.html">Areas</a>
       <a href="../search.html">Search Homes</a>
-      <a href="../index.html#listings">Properties</a>
-      <a href="../index.html#services">Services</a>
-      <a href="../index.html#join">Careers</a>
+      <a href="../properties.html">Properties</a>
+      <a href="../services.html">Services</a>
+      <a href="../about.html#join">Careers</a>
       <a href="#contact">Contact</a>
     </nav>
     <button class="menu-btn" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
@@ -123,7 +123,7 @@ foreach ($a in $areas) {
   </section>
 
   <nav class="breadcrumb container" aria-label="Breadcrumb">
-    <a href="../index.html">Home</a> <span>/</span> <a href="../index.html#areas">Areas We Serve</a> <span>/</span> <span aria-current="page">$(Esc $n)</span>
+    <a href="../index.html">Home</a> <span>/</span> <a href="../areas.html">Areas We Serve</a> <span>/</span> <span aria-current="page">$(Esc $n)</span>
   </nav>
 
   <section class="section about">
@@ -180,7 +180,7 @@ $highlights
       <p class="kicker light">Contact</p>
       <h2 class="display light">Ready to Move in <em>$(Esc $n)?</em></h2>
       <p>Tell us what you are looking for and a local agent will reply within one business day.</p>
-      <a href="../index.html#contact" class="btn btn-light">Contact Casa Sanchez</a>
+      <a href="../contact.html" class="btn btn-light">Contact Casa Sanchez</a>
     </div>
   </section>
 
@@ -199,7 +199,7 @@ $highlights
     <p class="kicker light">Realty &amp; Brokerage $middot Where Trust Turns into Legacy</p>
     <p class="footer-contact">8803 Futures Dr, Suite 14B, Orlando, FL 32819 $middot <a href="tel:+13219001799">(321) 900-1799</a> $middot <a href="mailto:yanet@casasanchezrealty.com">yanet@casasanchezrealty.com</a></p>
     <nav class="footer-nav">
-      <a href="../index.html#about">About</a><a href="../index.html#areas">Areas</a><a href="../search.html">Search Homes</a><a href="../index.html#listings">Properties</a><a href="../index.html#join">Careers</a><a href="../index.html#contact">Contact</a>
+      <a href="../about.html">About</a><a href="../areas.html">Areas</a><a href="../search.html">Search Homes</a><a href="../properties.html">Properties</a><a href="../services.html">Services</a><a href="../about.html#join">Careers</a><a href="../contact.html">Contact</a>
     </nav>
     <p class="legal">Licensed Real Estate Brokerage $middot License #000000 $middot Equal Housing Opportunity<br>&copy; <span id="year"></span> Casa Sanchez Realty. All rights reserved.</p>
   </footer>
@@ -214,7 +214,7 @@ $highlights
 
 # sitemap.xml
 $today = (Get-Date).ToString("yyyy-MM-dd")
-$urls = @("$Site/", "$Site/search.html") + ($areas | ForEach-Object { "$Site/areas/$($_.slug).html" })
+$urls = @("$Site/", "$Site/about.html", "$Site/areas.html", "$Site/properties.html", "$Site/services.html", "$Site/contact.html", "$Site/search.html") + ($areas | ForEach-Object { "$Site/areas/$($_.slug).html" })
 $sm = "<?xml version=""1.0"" encoding=""UTF-8""?>`n<urlset xmlns=""http://www.sitemaps.org/schemas/sitemap/0.9"">`n"
 foreach ($u in $urls) { $sm += "  <url><loc>$u</loc><lastmod>$today</lastmod></url>`n" }
 $sm += "</urlset>`n"

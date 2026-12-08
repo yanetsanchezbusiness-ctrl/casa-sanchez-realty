@@ -254,3 +254,27 @@ html { accent-color: var(--ink); }
   .contact-bar-btn { flex: 1; justify-content: center; padding: 1.05rem .5rem calc(1.05rem + env(safe-area-inset-bottom)); box-shadow: none; border-width: 1px 0 0; }
   body.has-contact-bar { padding-bottom: 3.4rem; }
 }
+
+/* Inner pages (About, Areas, Properties, Services, Contact) */
+.hero-page { height: 56vh; min-height: 400px; background-size: cover; background-position: center; }
+.hero-page h1 { font-size: clamp(3rem, 9vw, 6.5rem); margin-bottom: 0; }
+.hero-page .kicker { margin-bottom: 1.2rem; }
+.section-top { padding-top: clamp(48px, 6vw, 80px); }
+.more-link { margin-top: 2.6rem; }
+.more-link .link-arrow { margin-top: 0; }
+a.service { display: block; color: inherit; }
+a.service:hover h3 { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 1px; }
+.btn-ghost { background: transparent; color: #fff; }
+.btn-ghost:hover { background: #fff; color: var(--ink); }
+/* Phones: shorter photo cards so pages scroll less */
+@media (max-width: 620px) {
+  .area-card, .area-card.featured { aspect-ratio: 4 / 3; min-height: 0; }
+  .listing-photo { aspect-ratio: 4 / 3; }
+  .listing-grid { gap: 2.2rem; }
+}
+@media (max-width: 620px) {
+  a.service { display: grid; grid-template-columns: 112px 1fr; column-gap: 1.1rem; align-items: start; }
+  a.service .service-img { grid-row: 1 / 4; aspect-ratio: 1; height: auto; margin: 0; }
+  a.service h3 { font-size: 1.6rem; margin: .1rem 0 .4rem; }
+  a.service p { font-size: .92rem; line-height: 1.6; }
+}
