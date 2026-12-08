@@ -83,14 +83,3 @@ if (form) form.addEventListener("submit", e => {
 const year = document.getElementById("year");
 if (year) year.textContent = new Date().getFullYear();
 renderListings();
-
-// ---- MLS search page: show the Stellar MLS (Matrix) IDX search when a link is set ----
-const idx = document.getElementById("idx-search");
-if (idx && idx.dataset.idxUrl && idx.dataset.idxUrl.startsWith("https://")) {
-  const frame = document.createElement("iframe");
-  frame.src = idx.dataset.idxUrl;
-  frame.title = "Search Stellar MLS homes for sale";
-  frame.className = "idx-iframe";
-  frame.loading = "lazy";
-  idx.replaceChildren(frame);
-}
