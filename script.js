@@ -102,7 +102,8 @@ document.querySelectorAll(".filter").forEach(btn => btn.addEventListener("click"
 
 // Header turns solid on scroll
 const header = document.querySelector(".site-header");
-const onScroll = () => header.classList.toggle("scrolled", window.scrollY > 60);
+// (a header marked data-solid, like the page-not-found page, always stays solid)
+const onScroll = () => header.classList.toggle("scrolled", !!header.dataset.solid || window.scrollY > 60);
 window.addEventListener("scroll", onScroll, { passive: true });
 onScroll();
 
@@ -114,8 +115,10 @@ const setMenu = open => {
   header.classList.toggle("menu-open", open);
   menuBtn.setAttribute("aria-expanded", open);
 };
-menuBtn.addEventListener("click", () => setMenu(!nav.classList.contains("open")));
-nav.querySelectorAll("a").forEach(a => a.addEventListener("click", () => setMenu(false)));
+if (menuBtn && nav) {
+  menuBtn.addEventListener("click", () => setMenu(!nav.classList.contains("open")));
+  nav.querySelectorAll("a").forEach(a => a.addEventListener("click", () => setMenu(false)));
+}
 
 // "Talk to Our Broker" preselects the topic
 const topic = document.getElementById("topic");
@@ -169,3 +172,20 @@ if (form) form.addEventListener("submit", async e => {
 const year = document.getElementById("year");
 if (year) year.textContent = new Date().getFullYear();
 renderListings();
+
+// ---- Text Us / Call Us buttons, fixed at the bottom of every page ----
+const PHONE = "+13219001799";
+const contactBar = document.createElement("div");
+contactBar.className = "contact-bar";
+contactBar.setAttribute("aria-label", "Text or call Casa Sanchez Realty");
+contactBar.innerHTML = `
+  <a href="sms:${PHONE}" class="contact-bar-btn">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H7l-3 3z"/></svg>
+    <span>Text Us</span>
+  </a>
+  <a href="tel:${PHONE}" class="contact-bar-btn call">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1z"/></svg>
+    <span>Call Us</span>
+  </a>`;
+document.body.appendChild(contactBar);
+document.body.classList.add("has-contact-bar");
