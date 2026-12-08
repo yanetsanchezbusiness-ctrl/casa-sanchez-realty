@@ -102,6 +102,7 @@ foreach ($a in $areas) {
     <nav class="nav" aria-label="Main">
       <a href="../index.html#about">About</a>
       <a href="../index.html#areas">Areas</a>
+      <a href="../search.html">Search Homes</a>
       <a href="../index.html#listings">Properties</a>
       <a href="../index.html#services">Services</a>
       <a href="../index.html#join">Careers</a>
@@ -197,7 +198,7 @@ $highlights
     <p class="kicker light">Realty &amp; Brokerage $middot Where Trust Turns into Legacy</p>
     <p class="footer-contact">8803 Futures Dr, Suite 14B, Orlando, FL 32819 $middot <a href="tel:+13219001799">(321) 900-1799</a> $middot <a href="mailto:yanet@casasanchezrealty.com">yanet@casasanchezrealty.com</a></p>
     <nav class="footer-nav">
-      <a href="../index.html#about">About</a><a href="../index.html#areas">Areas</a><a href="../index.html#listings">Properties</a><a href="../index.html#join">Careers</a><a href="../index.html#contact">Contact</a>
+      <a href="../index.html#about">About</a><a href="../index.html#areas">Areas</a><a href="../search.html">Search Homes</a><a href="../index.html#listings">Properties</a><a href="../index.html#join">Careers</a><a href="../index.html#contact">Contact</a>
     </nav>
     <p class="legal">Licensed Real Estate Brokerage $middot License #000000 $middot Equal Housing Opportunity<br>&copy; <span id="year"></span> Casa Sanchez Realty. All rights reserved.</p>
   </footer>
@@ -212,7 +213,7 @@ $highlights
 
 # sitemap.xml
 $today = (Get-Date).ToString("yyyy-MM-dd")
-$urls = @("$Site/") + ($areas | ForEach-Object { "$Site/areas/$($_.slug).html" })
+$urls = @("$Site/", "$Site/search.html") + ($areas | ForEach-Object { "$Site/areas/$($_.slug).html" })
 $sm = "<?xml version=""1.0"" encoding=""UTF-8""?>`n<urlset xmlns=""http://www.sitemaps.org/schemas/sitemap/0.9"">`n"
 foreach ($u in $urls) { $sm += "  <url><loc>$u</loc><lastmod>$today</lastmod></url>`n" }
 $sm += "</urlset>`n"

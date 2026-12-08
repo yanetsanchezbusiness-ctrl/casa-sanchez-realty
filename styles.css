@@ -40,8 +40,9 @@ p + p { margin-top: 1.1rem; }
 .site-header.scrolled { background: rgba(246,242,236,.96); color: var(--ink); padding: 1rem 5%; box-shadow: 0 1px 0 var(--line); }
 .logo { font-family: var(--serif); font-size: 1.8rem; font-weight: 400; letter-spacing: .01em; }
 .nav { display: flex; gap: 2.2rem; }
-.nav a { font-size: .74rem; letter-spacing: .22em; text-transform: uppercase; opacity: .9; }
+.nav a { font-size: .74rem; letter-spacing: .22em; text-transform: uppercase; opacity: .9; white-space: nowrap; }
 .nav a:hover { opacity: .6; }
+@media (max-width: 1240px) { .nav { gap: 1.3rem; } .nav a { letter-spacing: .16em; } }
 .menu-btn { display: none; background: none; border: 0; cursor: pointer; width: 34px; height: 20px; position: relative; color: inherit; }
 .menu-btn span { position: absolute; left: 0; right: 0; height: 1px; background: currentColor; transition: .3s; }
 .menu-btn span:first-child { top: 4px; }
@@ -205,3 +206,15 @@ p + p { margin-top: 1.1rem; }
 .site-header.scrolled .logo img { height: 50px; }
 .footer-logo-img { width: 220px; height: auto; margin: 0 auto 1.4rem; display: block; }
 @media (max-width: 520px) { .logo img { height: 40px; } .site-header.scrolled .logo img { height: 36px; } }
+
+/* MLS search page */
+.hero-search { height: 70vh; min-height: 480px; background-size: cover; background-position: center; }
+.hero-search h1 { font-size: clamp(3rem, 9vw, 6.5rem); }
+.hero-search .kicker:first-child { margin-bottom: 1.2rem; }
+.idx-frame { min-height: 420px; }
+.idx-placeholder { padding: 3rem 0; }
+.idx-placeholder .display { margin-bottom: 1.6rem; }
+.idx-placeholder p { margin-bottom: 1.4rem; }
+.idx-actions { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; margin-top: 2.4rem; }
+.btn-outline { background: transparent; color: var(--ink); }
+.btn-outline:hover { background: var(--ink); color: #fff; }
