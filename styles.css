@@ -55,6 +55,7 @@ p + p { margin-top: 1.1rem; }
   background: linear-gradient(rgba(25,22,18,.35), rgba(25,22,18,.45)), url("https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=2000&q=80") center/cover; }
 .hero h1 { font-family: var(--serif); font-weight: 300; font-size: clamp(3.6rem, 12vw, 8.5rem); line-height: 1; margin-bottom: 1.6rem; }
 .hero .kicker { color: #fff; margin-bottom: 2.6rem; }
+.hero-content { padding: 0 6%; }
 
 /* Listings */
 .head-row { display: flex; justify-content: space-between; align-items: end; flex-wrap: wrap; gap: 1rem; margin-bottom: 3rem; }
