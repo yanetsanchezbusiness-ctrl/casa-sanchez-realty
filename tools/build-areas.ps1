@@ -160,7 +160,7 @@ $highlights
     <div class="container">
       <h2 class="display reveal"><em>Featured</em> $(Esc $n) Listings</h2>
       <div class="listing-grid" id="listing-grid" data-area="$(Esc $n)"></div>
-      <p class="fine" id="no-listings" hidden>New $(Esc $n) listings are coming soon. <a href="#contact">Contact us</a> for homes that are not yet online.</p>
+      <p class="fine" id="no-listings" hidden><a href="https://www.stellarmls.com/homes-for-sale/$($a.slug)-fl?referrer=272567371" target="_blank" rel="noopener">Search all $(Esc $n) homes for sale on Stellar MLS &rarr;</a> or <a href="#contact">contact us</a> for homes that are not yet online.</p>
     </div>
   </section>
 

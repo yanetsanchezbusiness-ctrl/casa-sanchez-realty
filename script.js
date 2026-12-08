@@ -1,18 +1,29 @@
 // ---- Properties: edit this list to show your real listings ----
-// area must match a city name (e.g. "Kissimmee") so the listing also shows on that city's page.
-// img: an Unsplash photo id, or a file you add to the repo (e.g. "images/house1.jpg").
+// area must match a city name (e.g. "Kissimmee", "St. Cloud") so the listing also shows on that city's page.
+// img: a file in the repo (e.g. "images/listings/house1.jpg") or an Unsplash photo id.
+// For land, leave out beds/baths/sqft and set acres (and lot, e.g. "60 x 100").
+// url: the listing on Stellar MLS Home Search (keep ?referrer=272567371 so inquiries come to you).
 const LISTINGS = [
-  { type: "sale", name: "Lakeside Retreat", price: 489000, area: "Kissimmee", beds: 4, baths: 3, sqft: 2450, img: "photo-1600585154340-be6161a56a0c" },
-  { type: "sale", name: "Champions Gate Villa", price: 615000, area: "Kissimmee", beds: 5, baths: 4, sqft: 3100, img: "photo-1613490493576-7fde63acd811" },
-  { type: "rent", name: "Downtown Orlando Residence", price: 2150, area: "Orlando", beds: 2, baths: 2, sqft: 1100, img: "photo-1502672260266-1c1ef2d93688" },
-  { type: "sale", name: "Park Avenue Cottage", price: 725000, area: "Winter Park", beds: 3, baths: 2, sqft: 1850, img: "photo-1564013799919-ab600027ffc6" },
-  { type: "rent", name: "Lake Nona Loft", price: 1950, area: "Lake Nona", beds: 1, baths: 1, sqft: 880, img: "photo-1560448204-e02f11c3d0e2" },
-  { type: "sale", name: "Horizon West Modern", price: 815000, area: "Winter Garden", beds: 4, baths: 3, sqft: 3100, img: "photo-1580587771525-78b9dba3b914" },
+  { type: "rent", name: "2528 Absolute Ave", price: 2500, area: "Haines City", beds: 5, baths: 3, sqft: 2112, note: "Brand new 2025 home",
+    img: "images/listings/2528-absolute-ave-haines-city.jpg",
+    url: "https://www.stellarmls.com/home-details/2528-absolute-ave-haines-city-fl-33844/8FCT6d4DLAn?propertySaleType=Rent&referrer=272567371" },
+  { type: "rent", name: "323 Preston Cove Dr", price: 2300, area: "St. Cloud", beds: 3, baths: 3, sqft: 1552, note: "Townhouse · built 2024",
+    img: "images/listings/323-preston-cove-st-cloud.jpg",
+    url: "https://www.stellarmls.com/home-details/323-preston-cove-drive-st-cloud-fl-34771/9NLrD1gzVNL?propertySaleType=Rent&referrer=272567371" },
+  { type: "sale", name: "4977 Cedarbrook Ln", price: 189990, area: "Hernando Beach", land: true, acres: 0.13, lot: "60 x 100", note: "Waterfront lot",
+    img: "images/listings/4977-cedarbrook-hernando-beach.jpg",
+    url: "https://www.stellarmls.com/home-details/4977-cedarbrook-ln-hernando-beach-fl-34607/4RtLjww74WA?propertySaleType=Sale&referrer=272567371" },
 ];
 
-const imgUrl = (i, w = 900) => i.startsWith("photo-") ? `https://images.unsplash.com/${i}?w=${w}&q=75&auto=format` : i;
+// Site root, so listing photos load from city pages too (script.js lives at the root).
+const SITE_ROOT = document.currentScript ? new URL(".", document.currentScript.src).href : "";
+const imgUrl = (i, w = 900) => i.startsWith("photo-") ? `https://images.unsplash.com/${i}?w=${w}&q=75&auto=format` : SITE_ROOT + i;
 const money = n => "$" + n.toLocaleString("en-US");
 const grid = document.getElementById("listing-grid");
+const specs = l => l.land
+  ? `${l.acres} Acres${l.lot ? ` · ${l.lot} Lot` : ""}`
+  : `${l.beds} Bed · ${l.baths} Bath · ${l.sqft.toLocaleString("en-US")} Sq Ft`;
+const altText = l => `${l.name} — ${l.land ? "land" : `${l.beds} bedroom home`} ${l.type === "sale" ? "for sale" : "for lease"} in ${l.area}, FL`;
 
 function renderListings(filter = "all") {
   if (!grid) return;
@@ -20,16 +31,18 @@ function renderListings(filter = "all") {
   const items = LISTINGS.filter(l => (!area || l.area === area) && (filter === "all" || l.type === filter));
   grid.innerHTML = items.map(l => `
       <article class="listing">
+        <a class="listing-link" href="${l.url || "#contact"}"${l.url ? ' target="_blank" rel="noopener"' : ""}>
         <div class="listing-photo">
-          <img src="${imgUrl(l.img)}" alt="${l.name} — ${l.beds} bedroom home ${l.type === "sale" ? "for sale" : "for lease"} in ${l.area}, FL" loading="lazy" width="900" height="1125">
+          <img src="${imgUrl(l.img)}" alt="${altText(l)}" loading="lazy" width="900" height="1125">
           <span class="tag">${l.type === "sale" ? "For Sale" : "For Lease"}</span>
         </div>
         <div class="listing-meta">
-          <span class="type">${l.area}, FL</span>
+          <span class="type">${l.area}, FL${l.note ? ` · ${l.note}` : ""}</span>
           <h3>${l.name}</h3>
           <div class="price">${money(l.price)}${l.type === "rent" ? " / month" : ""}</div>
-          <div class="specs">${l.beds} Bed · ${l.baths} Bath · ${l.sqft.toLocaleString("en-US")} Sq Ft</div>
+          <div class="specs">${specs(l)}</div>
         </div>
+        </a>
       </article>`).join("");
   const none = document.getElementById("no-listings");
   if (none) none.hidden = items.length > 0;
