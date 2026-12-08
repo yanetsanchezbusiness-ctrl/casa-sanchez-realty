@@ -1,0 +1,283 @@
+[
+    {
+        "slug":  "kissimmee",
+        "name":  "Kissimmee",
+        "county":  "Osceola County",
+        "tagline":  "Lakeside living, close to everything",
+        "hero":  "photo-1613490493576-7fde63acd811",
+        "intro":  "Kissimmee pairs small-town lakefront charm with a prime location minutes from the theme parks. With a vibrant Hispanic community, affordable new construction and a strong vacation-rental market, it\u0027s a favorite for families and investors alike.",
+        "highlights":  [
+                           [
+                               "Community",
+                               "A warm, bilingual community with a thriving Hispanic culture, restaurants and local businesses."
+                           ],
+                           [
+                               "Investment",
+                               "Close to the attractions — one of the most popular areas in Florida for short-term vacation rentals."
+                           ],
+                           [
+                               "Outdoors",
+                               "Lake Tohopekaliga, the lakefront park and trails, fishing and boating right in town."
+                           ]
+                       ],
+        "neighborhoods":  [
+                              "Downtown Kissimmee",
+                              "Old Town",
+                              "Celebration",
+                              "Poinciana",
+                              "Buenaventura Lakes",
+                              "Champions Gate",
+                              "Reunion",
+                              "Solivita"
+                          ]
+    },
+    {
+        "slug":  "orlando",
+        "name":  "Orlando",
+        "county":  "Orange County",
+        "tagline":  "The heart of Central Florida",
+        "hero":  "photo-1600585154340-be6161a56a0c",
+        "intro":  "From the lakes and brick streets of College Park to the energy of Downtown and Lake Eola, Orlando offers an incredible range of homes — historic bungalows, new construction, condos and family neighborhoods, all close to world-class entertainment, dining and jobs.",
+        "highlights":  [
+                           [
+                               "Lifestyle",
+                               "Lake Eola Park, a growing downtown, an active arts scene and hundreds of lakes across the city."
+                           ],
+                           [
+                               "Opportunity",
+                               "A strong, diverse job market in hospitality, healthcare, technology, aerospace and education."
+                           ],
+                           [
+                               "Connection",
+                               "Orlando International Airport, SunRail commuter rail and quick access to I-4 and the beaches."
+                           ]
+                       ],
+        "neighborhoods":  [
+                              "College Park",
+                              "Thornton Park",
+                              "Baldwin Park",
+                              "Audubon Park",
+                              "Lake Nona",
+                              "Dr. Phillips",
+                              "MetroWest",
+                              "Conway"
+                          ]
+    },
+    {
+        "slug":  "winter-park",
+        "name":  "Winter Park",
+        "county":  "Orange County",
+        "tagline":  "Timeless charm on the chain of lakes",
+        "hero":  "photo-1600607687939-ce8a6c25118c",
+        "intro":  "Tree-lined brick streets, a celebrated chain of lakes and the boutiques and cafés of Park Avenue make Winter Park one of Central Florida\u0027s most sought-after addresses — from classic estates to elegant townhomes.",
+        "highlights":  [
+                           [
+                               "Culture",
+                               "Park Avenue shopping and dining, Rollins College, museums and the Hannibal Square district."
+                           ],
+                           [
+                               "Lakes",
+                               "The Winter Park Chain of Lakes, connected by canals, with lakefront homes and scenic boat tours."
+                           ],
+                           [
+                               "Location",
+                               "Minutes from Downtown Orlando with its own SunRail station and walkable village feel."
+                           ]
+                       ],
+        "neighborhoods":  [
+                              "Park Avenue",
+                              "Hannibal Square",
+                              "Windsong",
+                              "Lake Sue",
+                              "Via Tuscany",
+                              "Aloma",
+                              "Lakemont"
+                          ]
+    },
+    {
+        "slug":  "winter-garden",
+        "name":  "Winter Garden",
+        "county":  "Orange County",
+        "tagline":  "Historic downtown, modern communities",
+        "hero":  "photo-1564013799919-ab600027ffc6",
+        "intro":  "Winter Garden blends a charming historic downtown on Plant Street with some of the region\u0027s most popular new communities in Horizon West. It\u0027s a top choice for families looking for newer homes, great amenities and a true sense of community.",
+        "highlights":  [
+                           [
+                               "Downtown",
+                               "Plant Street\u0027s restaurants, breweries, theater and one of the area\u0027s favorite farmers markets."
+                           ],
+                           [
+                               "Trails",
+                               "The West Orange Trail runs right through town for biking, walking and weekend rides."
+                           ],
+                           [
+                               "New Homes",
+                               "Master-planned communities in Horizon West with parks, pools and new schools."
+                           ]
+                       ],
+        "neighborhoods":  [
+                              "Historic Downtown",
+                              "Horizon West",
+                              "Hamlin",
+                              "Stoneybrook West",
+                              "Independence",
+                              "Oakland",
+                              "Lakeside Village"
+                          ]
+    },
+    {
+        "slug":  "lake-nona",
+        "name":  "Lake Nona",
+        "county":  "Orange County",
+        "tagline":  "Orlando\u0027s community of the future",
+        "hero":  "photo-1580587771525-78b9dba3b914",
+        "intro":  "Lake Nona is a master-planned community in southeast Orlando built around health, education and innovation. Modern homes, walkable town centers and Medical City make it one of the most in-demand places to live in the region.",
+        "highlights":  [
+                           [
+                               "Innovation",
+                               "Medical City, research and education campuses, and a growing technology and business hub."
+                           ],
+                           [
+                               "Lifestyle",
+                               "Lake Nona Town Center, parks, trails, sports facilities and community events year-round."
+                           ],
+                           [
+                               "Convenience",
+                               "Minutes from Orlando International Airport and major highways."
+                           ]
+                       ],
+        "neighborhoods":  [
+                              "Laureate Park",
+                              "Northlake Park",
+                              "Lake Nona Estates",
+                              "Eagle Creek",
+                              "Storey Park",
+                              "Randal Park",
+                              "Moss Park",
+                              "Isle of Pines"
+                          ]
+    },
+    {
+        "slug":  "sanford",
+        "name":  "Sanford",
+        "county":  "Seminole County",
+        "tagline":  "Historic riverfront living",
+        "hero":  "photo-1600047509807-ba8f99d2cdde",
+        "intro":  "Sanford sits on the shores of Lake Monroe with a revitalized historic downtown, a scenic riverwalk and a mix of historic homes and newer neighborhoods — often at more approachable prices than neighboring cities.",
+        "highlights":  [
+                           [
+                               "Downtown",
+                               "A walkable historic district with restaurants, breweries, shops and frequent street events."
+                           ],
+                           [
+                               "Waterfront",
+                               "The Sanford Riverwalk along Lake Monroe and easy access to the St. Johns River."
+                           ],
+                           [
+                               "Access",
+                               "Orlando Sanford International Airport, SunRail and quick routes to I-4 and SR-417."
+                           ]
+                       ],
+        "neighborhoods":  [
+                              "Historic Downtown",
+                              "Georgetown",
+                              "Goldsboro",
+                              "Mayfair",
+                              "Celery Avenue",
+                              "Lake Forest",
+                              "Hidden Lake"
+                          ]
+    },
+    {
+        "slug":  "clermont",
+        "name":  "Clermont",
+        "county":  "Lake County",
+        "tagline":  "Rolling hills and sparkling lakes",
+        "hero":  "photo-1512917774080-9991f1c4c750",
+        "intro":  "Clermont offers rare rolling hills, a chain of clear lakes and a relaxed, active lifestyle just west of Orlando. Spacious lots, new communities and value for money make it a favorite for growing families.",
+        "highlights":  [
+                           [
+                               "Active Living",
+                               "Known for cycling, running and triathlon training on its hills and lakeside trails."
+                           ],
+                           [
+                               "Lakes",
+                               "Waterfront Park and the Clermont Chain of Lakes for boating, paddling and sunsets."
+                           ],
+                           [
+                               "Space",
+                               "Larger lots and newer homes, with an easy drive to Orlando and the attractions."
+                           ]
+                       ],
+        "neighborhoods":  [
+                              "Downtown Clermont",
+                              "Kings Ridge",
+                              "Legends",
+                              "Waterbrooke",
+                              "Hartwood",
+                              "Wellness Way",
+                              "Lost Lake"
+                          ]
+    },
+    {
+        "slug":  "oviedo",
+        "name":  "Oviedo",
+        "county":  "Seminole County",
+        "tagline":  "Family-friendly, tree-lined and connected",
+        "hero":  "photo-1600596542815-ffad4c1539a9",
+        "intro":  "Oviedo is known for its family-friendly neighborhoods, Seminole County public schools and parks, with the University of Central Florida right next door. It\u0027s a peaceful, green place to call home with easy access to the rest of the region.",
+        "highlights":  [
+                           [
+                               "Families",
+                               "Quiet neighborhoods, parks and access to Seminole County Public Schools."
+                           ],
+                           [
+                               "Community",
+                               "Center Lake Park and Oviedo on the Park host concerts and events year-round."
+                           ],
+                           [
+                               "Location",
+                               "Next to UCF and the Central Florida Research Park, with quick access to SR-417."
+                           ]
+                       ],
+        "neighborhoods":  [
+                              "Alafaya Woods",
+                              "Twin Rivers",
+                              "Live Oak Reserve",
+                              "Kingsbridge",
+                              "Black Hammock",
+                              "Downtown Oviedo"
+                          ]
+    },
+    {
+        "slug":  "st-cloud",
+        "name":  "St. Cloud",
+        "county":  "Osceola County",
+        "tagline":  "Small-town feel on East Lake Toho",
+        "hero":  "photo-1600210492486-724fe5c67fb0",
+        "intro":  "St. Cloud offers a relaxed, small-town lifestyle on the shores of East Lake Tohopekaliga, with a historic downtown, growing new communities and great value — all within reach of Orlando and Lake Nona.",
+        "highlights":  [
+                           [
+                               "Lakefront",
+                               "The St. Cloud Lakefront Park, marina and trail along East Lake Toho."
+                           ],
+                           [
+                               "Value",
+                               "Newer homes and larger lots at attractive prices compared with much of the metro area."
+                           ],
+                           [
+                               "Growth",
+                               "New master-planned communities, shops and schools serving a fast-growing area."
+                           ]
+                       ],
+        "neighborhoods":  [
+                              "Historic Downtown",
+                              "Narcoossee",
+                              "Harmony",
+                              "Twin Lakes",
+                              "Stevens Plantation",
+                              "Hanover Lakes",
+                              "Gramercy Farms"
+                          ]
+    }
+]
