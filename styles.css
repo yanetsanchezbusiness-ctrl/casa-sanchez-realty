@@ -154,6 +154,14 @@ p + p { margin-top: 1.1rem; }
 .area-links a { font-family: var(--serif); font-size: 1.6rem; border-bottom: 1px solid transparent; }
 .area-links a:hover { border-color: var(--ink); }
 
+/* Agents */
+.agent-list { display: flex; justify-content: center; flex-wrap: wrap; gap: 2rem 5rem; margin-top: 1rem; }
+.agent { min-width: 240px; border-top: 1px solid var(--line); padding-top: 1.6rem; }
+.agent h3 { font-family: var(--serif); font-weight: 400; font-size: 2rem; line-height: 1.2; }
+.agent p { color: var(--muted); font-size: .78rem; letter-spacing: .2em; text-transform: uppercase; margin-top: .4rem; }
+.footer-contact { font-size: .88rem; margin-top: -.4rem; }
+.footer-contact a { border-bottom: 1px solid rgba(255,255,255,.3); }
+
 /* Reveal on scroll */
 .reveal { opacity: 0; transform: translateY(24px); transition: opacity 1s ease, transform 1s ease; }
 .reveal.in { opacity: 1; transform: none; }

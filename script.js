@@ -76,7 +76,7 @@ if (form) form.addEventListener("submit", e => {
   e.preventDefault();
   const f = e.target;
   const body = `Name: ${f.first.value} ${f.last.value}\nEmail: ${f.email.value}\nPhone: ${f.phone.value}\nArea: ${f.area.value}\nInterested in: ${f.topic.value}\n\n${f.message.value}`;
-  location.href = `mailto:info@casasanchezrealty.com?subject=${encodeURIComponent("Website inquiry: " + f.topic.value)}&body=${encodeURIComponent(body)}`;
+  location.href = `mailto:yanet@casasanchezrealty.com?subject=${encodeURIComponent("Website inquiry: " + f.topic.value)}&body=${encodeURIComponent(body)}`;
   document.getElementById("form-note").textContent = "Thank you — your email app should open to send your message.";
 });
 

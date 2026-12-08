@@ -12,7 +12,7 @@ function Esc([string]$s) { [Net.WebUtility]::HtmlEncode($s) }
 function Img([string]$id, [int]$w) { "https://images.unsplash.com/$($id)?w=$w&q=78&auto=format" }
 function JsonStr([string]$s) { ($s | ConvertTo-Json) }
 
-$phone = "+1-000-000-0000"
+$phone = "+1-321-900-1799"
 $mdash = [char]0x2014
 $middot = [char]0x00B7
 
@@ -83,7 +83,7 @@ foreach ($a in $areas) {
   <script type="application/ld+json">
   {"@context":"https://schema.org","@graph":[
     {"@type":"RealEstateAgent","@id":"$Site/#business","name":"Casa Sanchez Realty","url":"$Site/","telephone":"$phone","image":"$(Img $a.hero 1200)","priceRange":"`$`$","knowsLanguage":["en","es"],
-     "address":{"@type":"PostalAddress","addressLocality":"Kissimmee","addressRegion":"FL","addressCountry":"US"},
+     "address":{"@type":"PostalAddress","streetAddress":"8803 Futures Dr, Suite 14B","addressLocality":"Orlando","addressRegion":"FL","postalCode":"32819","addressCountry":"US"},
      "areaServed":{"@type":"City","name":"$n, Florida"}},
     {"@type":"WebPage","@id":"$url","url":"$url","name":$(JsonStr $title),"description":$(JsonStr $desc),"about":{"@type":"City","name":"$n","containedInPlace":{"@type":"AdministrativeArea","name":"$($a.county), Florida"}}},
     {"@type":"BreadcrumbList","itemListElement":[
@@ -193,7 +193,8 @@ $highlights
 
   <footer class="site-footer">
     <div class="footer-logo">Casa Sanchez</div>
-    <p class="kicker light">Realty &amp; Brokerage $middot Kissimmee &amp; Central Florida</p>
+    <p class="kicker light">Realty &amp; Brokerage $middot Where Trust Turns into Legacy</p>
+    <p class="footer-contact">8803 Futures Dr, Suite 14B, Orlando, FL 32819 $middot <a href="tel:+13219001799">(321) 900-1799</a> $middot <a href="mailto:yanet@casasanchezrealty.com">yanet@casasanchezrealty.com</a></p>
     <nav class="footer-nav">
       <a href="../index.html#about">About</a><a href="../index.html#areas">Areas</a><a href="../index.html#listings">Properties</a><a href="../index.html#join">Careers</a><a href="../index.html#contact">Contact</a>
     </nav>

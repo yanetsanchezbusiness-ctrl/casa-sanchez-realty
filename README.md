@@ -16,12 +16,14 @@ A static website (HTML/CSS/JS, no build step needed to view) for a bilingual rea
 2. Run: `powershell -ExecutionPolicy Bypass -File tools\build-areas.ps1`
 3. For a new city, also add a card in the "Areas" section and footer of `index.html`, and an option in the contact form's Area list.
 
-## Before going live, replace the placeholders
-- Phone number, street address, ZIP and hours (`index.html` Contact section and its structured data in `<head>`; `$phone` in `tools/build-areas.ps1`)
-- Email address `info@casasanchezrealty.com` (`index.html`, `script.js`)
+## Business details
+Office: 8803 Futures Dr, Suite 14B, Orlando, FL 32819 · (321) 900-1799 · yanet@casasanchezrealty.com
+Hours: Mon–Thu 9–5, Fri 9–12. These appear in `index.html` (Contact section, footer and structured data in `<head>`) and in `tools/build-areas.ps1` (city pages).
+
+## Still to replace
 - Brokerage license number (footers)
 - Sample listings in `script.js`
-- Stock photos (from Unsplash) — your own property and city photos are better for SEO
+- Stock photos (from Unsplash) — add the broker headshot, agent photos and your own property photos
 
 ## SEO included
 - Unique title, meta description and canonical URL on every page
