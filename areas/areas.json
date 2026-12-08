@@ -13,7 +13,7 @@
                            ],
                            [
                                "Investment",
-                               "Close to the attractions — one of the most popular areas in Florida for short-term vacation rentals."
+                               "Close to the attractions and one of the most popular areas in Florida for short-term vacation rentals."
                            ],
                            [
                                "Outdoors",
@@ -37,7 +37,7 @@
         "county":  "Orange County",
         "tagline":  "The heart of Central Florida",
         "hero":  "photo-1600585154340-be6161a56a0c",
-        "intro":  "From the lakes and brick streets of College Park to the energy of Downtown and Lake Eola, Orlando offers an incredible range of homes — historic bungalows, new construction, condos and family neighborhoods, all close to world-class entertainment, dining and jobs.",
+        "intro":  "From the lakes and brick streets of College Park to the energy of Downtown and Lake Eola, Orlando offers an incredible range of homes: historic bungalows, new construction, condos and family neighborhoods, all close to world-class entertainment, dining and jobs.",
         "highlights":  [
                            [
                                "Lifestyle",
@@ -69,7 +69,7 @@
         "county":  "Orange County",
         "tagline":  "Timeless charm on the chain of lakes",
         "hero":  "photo-1600607687939-ce8a6c25118c",
-        "intro":  "Tree-lined brick streets, a celebrated chain of lakes and the boutiques and cafés of Park Avenue make Winter Park one of Central Florida\u0027s most sought-after addresses — from classic estates to elegant townhomes.",
+        "intro":  "Tree-lined brick streets, a celebrated chain of lakes and the boutiques and cafés of Park Avenue make Winter Park one of Central Florida\u0027s most sought-after addresses, from classic estates to elegant townhomes.",
         "highlights":  [
                            [
                                "Culture",
@@ -163,7 +163,7 @@
         "county":  "Seminole County",
         "tagline":  "Historic riverfront living",
         "hero":  "photo-1600047509807-ba8f99d2cdde",
-        "intro":  "Sanford sits on the shores of Lake Monroe with a revitalized historic downtown, a scenic riverwalk and a mix of historic homes and newer neighborhoods — often at more approachable prices than neighboring cities.",
+        "intro":  "Sanford sits on the shores of Lake Monroe with a revitalized historic downtown, a scenic riverwalk and a mix of historic homes and newer neighborhoods, often at more approachable prices than neighboring cities.",
         "highlights":  [
                            [
                                "Downtown",
@@ -255,7 +255,7 @@
         "county":  "Osceola County",
         "tagline":  "Small-town feel on East Lake Toho",
         "hero":  "photo-1600210492486-724fe5c67fb0",
-        "intro":  "St. Cloud offers a relaxed, small-town lifestyle on the shores of East Lake Tohopekaliga, with a historic downtown, growing new communities and great value — all within reach of Orlando and Lake Nona.",
+        "intro":  "St. Cloud offers a relaxed, small-town lifestyle on the shores of East Lake Tohopekaliga, with a historic downtown, growing new communities and great value, all within reach of Orlando and Lake Nona.",
         "highlights":  [
                            [
                                "Lakefront",

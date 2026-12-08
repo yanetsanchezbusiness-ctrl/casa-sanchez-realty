@@ -23,7 +23,7 @@ const grid = document.getElementById("listing-grid");
 const specs = l => l.land
   ? `${l.acres} Acres${l.lot ? ` · ${l.lot} Lot` : ""}`
   : `${l.beds} Bed · ${l.baths} Bath · ${l.sqft.toLocaleString("en-US")} Sq Ft`;
-const altText = l => `${l.name} — ${l.land ? "land" : `${l.beds} bedroom home`} ${l.type === "sale" ? "for sale" : "for lease"} in ${l.area}, FL`;
+const altText = l => `${l.name}, ${l.land ? "land" : `${l.beds} bedroom home`} ${l.type === "sale" ? "for sale" : "for lease"} in ${l.area}, FL`;
 
 function renderListings(filter = "all") {
   if (!grid) return;
@@ -83,14 +83,14 @@ const io = new IntersectionObserver(entries => entries.forEach(e => {
 document.querySelectorAll(".reveal").forEach(el => io.observe(el));
 
 // Contact form: GitHub Pages has no server, so this opens the visitor's email app.
-// To receive submissions directly, connect a form service (e.g. Formspree) — see README.
+// To receive submissions directly, connect a form service (e.g. Formspree); see README.
 const form = document.getElementById("contact-form");
 if (form) form.addEventListener("submit", e => {
   e.preventDefault();
   const f = e.target;
   const body = `Name: ${f.first.value} ${f.last.value}\nEmail: ${f.email.value}\nPhone: ${f.phone.value}\nArea: ${f.area.value}\nInterested in: ${f.topic.value}\n\n${f.message.value}`;
   location.href = `mailto:yanet@casasanchezrealty.com?subject=${encodeURIComponent("Website inquiry: " + f.topic.value)}&body=${encodeURIComponent(body)}`;
-  document.getElementById("form-note").textContent = "Thank you — your email app should open to send your message.";
+  document.getElementById("form-note").textContent = "Thank you! Your email app should open to send your message.";
 });
 
 const year = document.getElementById("year");

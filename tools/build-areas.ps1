@@ -20,7 +20,7 @@ foreach ($a in $areas) {
   $n = $a.name
   $url = "$Site/areas/$($a.slug).html"
   $title = "$n, FL Homes for Sale & Real Estate | Casa Sanchez Realty"
-  $desc = "Buy, sell or invest in $n, FL with Casa Sanchez Realty " + $mdash + " bilingual local realtors, homes for sale and neighborhood guides. Se habla espa" + [char]0x00F1 + "ol."
+  $desc = "Buy, sell or invest in $n, FL with Casa Sanchez Realty, bilingual local realtors, homes for sale and neighborhood guides. Se habla espa" + [char]0x00F1 + "ol."
   $heroImg = Img $a.hero 2000
 
   $highlights = ""
