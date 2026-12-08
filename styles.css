@@ -278,3 +278,10 @@ a.service:hover h3 { text-decoration: underline; text-underline-offset: 6px; tex
   a.service h3 { font-size: 1.6rem; margin: .1rem 0 .4rem; }
   a.service p { font-size: .92rem; line-height: 1.6; }
 }
+
+/* Home: the 3 featured homes sit in one row */
+@media (min-width: 721px) { .listing-grid[data-limit="3"] { grid-template-columns: repeat(3, 1fr); gap: 2rem 1.4rem; } }
+
+/* Keyboard users can see where they are */
+a:focus-visible, button:focus-visible, summary:focus-visible, select:focus-visible, input:focus-visible, textarea:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.hero a:focus-visible, .join a:focus-visible, .site-footer a:focus-visible, .area-card:focus-visible, .site-header:not(.scrolled) a:focus-visible { outline-color: #fff; }

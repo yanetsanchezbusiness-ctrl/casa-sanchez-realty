@@ -90,7 +90,7 @@ foreach ($a in $areas) {
     {"@type":"WebPage","@id":"$url","url":"$url","name":$(JsonStr $title),"description":$(JsonStr $desc),"about":{"@type":"City","name":"$n","containedInPlace":{"@type":"AdministrativeArea","name":"$($a.county), Florida"}}},
     {"@type":"BreadcrumbList","itemListElement":[
       {"@type":"ListItem","position":1,"name":"Home","item":"$Site/"},
-      {"@type":"ListItem","position":2,"name":"Areas We Serve","item":"$Site/#areas"},
+      {"@type":"ListItem","position":2,"name":"Areas We Serve","item":"$Site/areas.html"},
       {"@type":"ListItem","position":3,"name":"$n","item":"$url"}]},
     {"@type":"FAQPage","mainEntity":[$faqLd]}
   ]}

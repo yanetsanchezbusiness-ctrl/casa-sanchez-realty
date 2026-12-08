@@ -3,7 +3,8 @@
 A static website (HTML/CSS/JS, no build step needed to view) for a bilingual real estate brokerage based in Kissimmee, FL, serving Orlando and Central Florida. Ready to host free on **GitHub Pages**.
 
 ## Files
-- `index.html` — homepage (about, areas, featured homes, services, process, careers, contact)
+- `index.html` — home page: a short preview of each page (3 areas, 3 featured homes, services, contact banner)
+- `about.html` (broker, agents, philosophy, careers), `areas.html` (all city cards), `properties.html` (all listings + recently sold), `services.html` (services + process), `contact.html` (contact form), `search.html` (Stellar MLS search)
 - `areas/*.html` — one SEO page per city (Kissimmee, Orlando, St. Cloud, Lake Nona, Winter Park, Winter Garden, Clermont, Sanford, Oviedo)
 - `areas/areas.json` — the text for every city page
 - `tools/build-areas.ps1` — rebuilds the city pages and `sitemap.xml` from `areas.json`
@@ -14,11 +15,11 @@ A static website (HTML/CSS/JS, no build step needed to view) for a bilingual rea
 ## Add or edit a city
 1. Edit `areas/areas.json` (copy an existing city block for a new one).
 2. Run: `powershell -ExecutionPolicy Bypass -File tools\build-areas.ps1`
-3. For a new city, also add a card in the "Areas" section and footer of `index.html`, and an option in the contact form's Area list.
+3. For a new city, also add a card to `areas.html`, a link in the footer of every page, and an option in the Area list of `contact.html`.
 
 ## Business details
 Office: 8803 Futures Dr, Suite 14B, Orlando, FL 32819 · (321) 900-1799 · yanet@casasanchezrealty.com
-Hours: Mon–Thu 9–5, Fri 9–12. These appear in `index.html` (Contact section, footer and structured data in `<head>`) and in `tools/build-areas.ps1` (city pages).
+Hours: Mon–Thu 9–5, Fri 9–12. These appear in `contact.html` (Contact section), every page footer, the structured data in the `<head>` of `index.html`, and in `tools/build-areas.ps1` (city pages).
 
 ## Still to replace
 - Brokerage license number (footers)
