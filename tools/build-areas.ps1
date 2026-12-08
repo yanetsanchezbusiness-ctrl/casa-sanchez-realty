@@ -61,6 +61,7 @@ foreach ($a in $areas) {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6f2ec">
   <title>$(Esc $title)</title>
   <meta name="description" content="$(Esc $desc)">
   <link rel="canonical" href="$url">
@@ -112,7 +113,7 @@ foreach ($a in $areas) {
   </header>
 
   <main>
-  <section class="hero hero-city" style="background-image:linear-gradient(rgba(25,22,18,.4),rgba(25,22,18,.5)),url('$heroImg')">
+  <section class="hero hero-city" style="background-image:linear-gradient(rgba(30,27,23,.4),rgba(30,27,23,.5)),url('$heroImg')">
     <div class="hero-content reveal">
       <p class="kicker">$(Esc $a.county), Florida</p>
       <h1>$(Esc $n) Real Estate</h1>
