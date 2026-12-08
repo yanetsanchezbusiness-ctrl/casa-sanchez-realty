@@ -154,7 +154,17 @@ p + p { margin-top: 1.1rem; }
 .area-links a { font-family: var(--serif); font-size: 1.6rem; border-bottom: 1px solid transparent; }
 .area-links a:hover { border-color: var(--ink); }
 
+/* Broker photo */
+.split-photo { overflow: hidden; min-height: 420px; background: var(--tint); }
+.split-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; display: block; }
+.service-img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block; margin-bottom: 1.6rem; }
+.service { border-top: 0; padding-top: 0; }
+
 /* Agents */
+.agents-wrap { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(40px, 6vw, 90px); align-items: center; }
+.agents-photo img { width: 100%; height: auto; display: block; }
+.agents-text .agent-list { justify-content: flex-start; flex-direction: column; gap: 1.6rem; }
+@media (max-width: 960px) { .agents-wrap { grid-template-columns: 1fr; } }
 .agent-list { display: flex; justify-content: center; flex-wrap: wrap; gap: 2rem 5rem; margin-top: 1rem; }
 .agent { min-width: 240px; border-top: 1px solid var(--line); padding-top: 1.6rem; }
 .agent h3 { font-family: var(--serif); font-weight: 400; font-size: 2rem; line-height: 1.2; }

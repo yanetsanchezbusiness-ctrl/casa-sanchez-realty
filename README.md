@@ -23,7 +23,7 @@ Hours: Mon–Thu 9–5, Fri 9–12. These appear in `index.html` (Contact sectio
 ## Still to replace
 - Brokerage license number (footers)
 - Sample listings in `script.js`
-- Stock photos (from Unsplash) — add the broker headshot, agent photos and your own property photos
+- Remaining stock photos (from Unsplash): hero, city pages and listings. Your photos are in `images/`.
 
 ## SEO included
 - Unique title, meta description and canonical URL on every page
