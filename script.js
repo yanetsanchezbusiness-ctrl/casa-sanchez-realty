@@ -4,6 +4,18 @@
 // For land, leave out beds/baths/sqft and set acres (and lot, e.g. "60 x 100").
 // url: the listing on Stellar MLS Home Search (keep ?referrer=272567371 so inquiries come to you).
 const LISTINGS = [
+  { type: "sale", name: "195 E Cedarwood Cir", price: 350000, area: "Kissimmee", beds: 3, baths: 2, sqft: 1390, note: "Single family",
+    img: "images/listings/195-e-cedarwood-kissimmee.jpg",
+    url: "https://www.stellarmls.com/home-details/195-e-cedarwood-cir-kissimmee-fl-34743/hDJiJPEEOyk?propertySaleType=Sale&referrer=272567371" },
+  { type: "sale", name: "108 Kilkenny Ct", price: 505000, area: "Longwood", beds: 3, baths: 2, sqft: 1979, note: "Updated pool home",
+    img: "images/listings/108-kilkenny-longwood.jpg",
+    url: "https://www.stellarmls.com/home-details/108-kilkenny-ct-longwood-fl-32779/fxQxcsVvghI?propertySaleType=Sale&referrer=272567371" },
+  { type: "sale", name: "1762 Howland Blvd", price: 265000, area: "Deltona", beds: 2, baths: 3, sqft: 1246, note: "Single family",
+    img: "images/listings/1762-howland-deltona.jpg",
+    url: "https://www.stellarmls.com/home-details/1762-howland-blvd-deltona-fl-32738/lDQaFxQKeZ3?propertySaleType=Sale&referrer=272567371" },
+  { type: "sale", name: "6065 NW 186th St #312", price: 260000, area: "Hialeah", beds: 2, baths: 2, sqft: 1004, note: "Condo",
+    img: "images/listings/6065-nw-186th-hialeah.jpg",
+    url: "https://www.stellarmls.com/home-details/6065-nw-186th-st-unit-312-hialeah-fl-33015/cTgCaEC8CXD?propertySaleType=Sale&referrer=272567371" },
   { type: "rent", name: "2528 Absolute Ave", price: 2500, area: "Haines City", beds: 5, baths: 3, sqft: 2112, note: "Brand new 2025 home",
     img: "images/listings/2528-absolute-ave-haines-city.jpg",
     url: "https://www.stellarmls.com/home-details/2528-absolute-ave-haines-city-fl-33844/8FCT6d4DLAn?propertySaleType=Rent&referrer=272567371" },
@@ -13,6 +25,20 @@ const LISTINGS = [
   { type: "sale", name: "4977 Cedarbrook Ln", price: 189990, area: "Hernando Beach", land: true, acres: 0.13, lot: "60 x 100", note: "Waterfront lot",
     img: "images/listings/4977-cedarbrook-hernando-beach.jpg",
     url: "https://www.stellarmls.com/home-details/4977-cedarbrook-ln-hernando-beach-fl-34607/4RtLjww74WA?propertySaleType=Sale&referrer=272567371" },
+  { type: "sale", name: "3001 E 21st St", price: 20000, area: "Alva", land: true, acres: 0.25, lot: "105 x 104", note: "Corner lot",
+    img: "images/listings/3001-e-21st-alva.jpg",
+    url: "https://www.stellarmls.com/home-details/3001-e-21st-st-alva-fl-33920/ljLDkKV8gni?propertySaleType=Sale&referrer=272567371" },
+];
+
+// ---- Recently sold: closed sales from the Stellar MLS production report ----
+// side: "Seller" if we listed it, "Buyer" if we represented the buyer. price = final sale price.
+const SOLD = [
+  { name: "166 W 11th St", area: "Chuluota", price: 595000, beds: 5, baths: 3, sqft: 3579, side: "Buyer", closed: "Dec 2026" },
+  { name: "5382 Whispering Garden Way", area: "Clermont", price: 265740, beds: 2, baths: 2, sqft: 1421, side: "Buyer", closed: "Oct 2026" },
+  { name: "5368 Butterfly Ct", area: "Leesburg", price: 315000, beds: 3, baths: 2, sqft: 1991, side: "Buyer", closed: "Sep 2026" },
+  { name: "2152 Valencia Blossom St", area: "Clermont", price: 330000, beds: 3, baths: 3, sqft: 1484, side: "Buyer", closed: "Aug 2026" },
+  { name: "13 Gracie Rd", area: "DeBary", price: 510000, beds: 4, baths: 3, sqft: 2165, side: "Buyer", closed: "Jul 2026" },
+  { name: "5322 Lisa Ave", area: "Lakeland", price: 450000, beds: 4, baths: 2, sqft: 2107, side: "Seller", closed: "Jul 2026" },
 ];
 
 // Site root, so listing photos load from city pages too (script.js lives at the root).
@@ -47,6 +73,26 @@ function renderListings(filter = "all") {
   const none = document.getElementById("no-listings");
   if (none) none.hidden = items.length > 0;
 }
+
+function renderSold() {
+  const soldGrid = document.getElementById("sold-grid");
+  if (!soldGrid) return;
+  soldGrid.innerHTML = SOLD.map(s => `
+      <article class="sold-card">
+        <span class="sold-tag">Sold · ${s.closed}</span>
+        <h3>${s.name}</h3>
+        <span class="type">${s.area}, FL</span>
+        <div class="price">${money(s.price)}</div>
+        <div class="specs">${s.beds} Bed · ${s.baths} Bath · ${s.sqft.toLocaleString("en-US")} Sq Ft</div>
+        <div class="sold-side">Represented the ${s.side.toLowerCase()}</div>
+      </article>`).join("");
+  const total = SOLD.reduce((sum, s) => sum + s.price, 0);
+  const vol = document.getElementById("sold-volume");
+  const count = document.getElementById("sold-count");
+  if (vol) vol.textContent = "$" + (Math.floor(total / 1e5) / 10) + "M+"; // rounds down, e.g. $2.4M+
+  if (count) count.textContent = SOLD.length;
+}
+renderSold();
 
 document.querySelectorAll(".filter").forEach(btn => btn.addEventListener("click", () => {
   document.querySelectorAll(".filter").forEach(b => b.classList.remove("active"));

@@ -220,3 +220,18 @@ p + p { margin-top: 1.1rem; }
 .search-cities .kicker { margin-bottom: 1.4rem; }
 .search-help { margin-top: 4.5rem; padding-top: 3rem; border-top: 1px solid var(--line); }
 .listing-link { display: block; color: inherit; }
+
+/* Recently sold */
+.sold-stats { display: flex; gap: 3rem; }
+.sold-stats div { display: flex; flex-direction: column; }
+.sold-stats strong { font-family: var(--serif); font-weight: 400; font-size: 2.6rem; line-height: 1; }
+.sold-stats span { font-size: .7rem; letter-spacing: .22em; text-transform: uppercase; color: var(--muted); margin-top: .4rem; }
+.sold-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.6rem; }
+.sold-card { border: 1px solid var(--line); padding: 1.8rem 1.6rem; background: #fff; }
+.sold-card .sold-tag { display: inline-block; font-size: .66rem; letter-spacing: .22em; text-transform: uppercase; background: var(--ink); color: #fff; padding: .35rem .7rem; margin-bottom: 1.1rem; }
+.sold-card h3 { font-family: var(--serif); font-weight: 400; font-size: 1.55rem; line-height: 1.2; }
+.sold-card .type { display: block; font-size: .7rem; letter-spacing: .22em; text-transform: uppercase; color: var(--muted); margin: .3rem 0 .9rem; }
+.sold-card .price { font-size: 1.05rem; }
+.sold-card .specs { font-size: .82rem; color: var(--muted); }
+.sold-card .sold-side { font-size: .78rem; margin-top: .9rem; padding-top: .9rem; border-top: 1px solid var(--line); color: var(--muted); }
+@media (max-width: 620px) { .sold-stats { gap: 2rem; margin-top: 1.4rem; } }
