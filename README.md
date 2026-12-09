@@ -9,7 +9,8 @@ A static website (HTML/CSS/JS, no build step needed to view) for a bilingual rea
 - `areas/areas.json` — the text for every city page
 - `tools/build-areas.ps1` — rebuilds the city pages and `sitemap.xml` from `areas.json`
 - `styles.css` — colors and layout (brand colors at the top under `:root`)
-- `script.js` — featured listings (edit the `LISTINGS` list) and contact form
+- `script.js` — listings (edit the `LISTINGS` list: price, details, description) and the contact forms
+- `listing.html` — one page per listing, `listing.html?id=<id>`, drawn from `LISTINGS`; photos go in `images/listings/<id>/1.jpg, 2.jpg, ...`
 - `sitemap.xml`, `robots.txt`, `favicon.svg`
 
 ## Add or edit a city
